@@ -1,18 +1,14 @@
-# ムサシ LAL-315 梁取り付けクランプアタッチメント 設計レポート（v2・正立設置対応）
+# ムサシ LAL-315 梁取り付けクランプアタッチメント 設計レポート
 
-センサーライト本体（ムサシ `LAL-315`）を**正立状態（LEDランプが上・人感センサーが下・正面が水平向き）**で木製梁（縦 130 mm × 横 102 mm）の下面から吊り下げ固定できるよう、**105 mm 垂直首 ＋ 滑らかな 90° トーラスエルボ（内側補強リブ付き）＋ 90°回転した正立アタッチメントブロック**へ再設計し、OpenCASCADE (`build123d`) で生成・検証しました。
+センサーライト本体（ムサシ `LAL-315`）を**正立状態（LEDランプが上・人感センサーが下・正面が水平向き）で**木製梁（縦 130 mm × 横 102 mm）の下面から吊り下げ固定できるよう、**105 mm 垂直首 ＋ 滑らかな 90° トーラスエルボ（内側補強リブ付き）＋ 90°回転した正立アタッチメントブロック**へ再設計し、OpenCASCADE (`build123d`) で生成・検証しました。
 
 ---
 
 ## 1. 形状・断面・造形レイアウト検証
 
-````carousel
-![4面組立レンダリング（v2 正立設置）](/Users/mikiken/.gemini/antigravity/brain/2792f9d6-339d-49b3-b76c-69108278cb90/render_assembly_4view.png)
-<!-- slide -->
-![エンジニアリング断面検証図（v2 正立設置）](/Users/mikiken/.gemini/antigravity/brain/2792f9d6-339d-49b3-b76c-69108278cb90/render_cross_sections.png)
-<!-- slide -->
-![Creality K1 造形プレート配置（v2）](/Users/mikiken/.gemini/antigravity/brain/2792f9d6-339d-49b3-b76c-69108278cb90/render_k1_print_plates.png)
-````
+![4面組立レンダリング（v2 正立設置）](output/render_assembly_4view.png)
+![エンジニアリング断面検証図（v2 正立設置）](output/render_cross_sections.png)
+![Creality K1 造形プレート配置（v2）](output/render_k1_print_plates.png)
 
 ---
 
@@ -53,13 +49,13 @@
 すべてのモデルファイルは `output/` フォルダに最新（v2）として上書き出力済みです。
 
 - **Creality K1 印刷用（積層強度最適・ナットポケット上向き姿勢に回転済）**:
-  - 下パーツ（クランプ下＋90°エルボ＋正立ブロック）: [sensorlight_bracket_lower_print.3mf](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_lower_print.3mf) / [sensorlight_bracket_lower_print.stl](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_lower_print.stl)
-  - 上パーツ（クランプ上）: [sensorlight_bracket_upper_print.3mf](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_upper_print.3mf) / [sensorlight_bracket_upper_print.stl](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_upper_print.stl)
+  - 下パーツ（クランプ下＋90°エルボ＋正立ブロック）: [sensorlight_bracket_lower_print.3mf](output/sensorlight_bracket_lower_print.3mf) / [sensorlight_bracket_lower_print.stl](output/sensorlight_bracket_lower_print.stl)
+  - 上パーツ（クランプ上）: [sensorlight_bracket_upper_print.3mf](output/sensorlight_bracket_upper_print.3mf) / [sensorlight_bracket_upper_print.stl](output/sensorlight_bracket_upper_print.stl)
 - **STEP（CAD 確認・二次編集用）**:
-  - [sensorlight_bracket_assembly.step](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_assembly.step)
-  - [sensorlight_bracket_upper.step](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_upper.step) / [sensorlight_bracket_lower.step](file:///Users/mikiken/workspace/3dp/output/sensorlight_bracket_lower.step)
+  - [sensorlight_bracket_assembly.step](output/sensorlight_bracket_assembly.step)
+  - [sensorlight_bracket_upper.step](output/sensorlight_bracket_upper.step) / [sensorlight_bracket_lower.step](output/sensorlight_bracket_lower.step)
 - **パラメトリックソース & 環境**:
-  - [bracket.py](file:///Users/mikiken/workspace/3dp/bracket.py) / [render_views.py](file:///Users/mikiken/workspace/3dp/render_views.py) / [flake.nix](file:///Users/mikiken/workspace/3dp/flake.nix)
+  - [bracket.py](bracket.py) / [render_views.py](render_views.py) / [flake.nix](flake.nix)
 
 ---
 
