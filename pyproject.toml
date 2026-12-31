@@ -1,0 +1,13 @@
+[project]
+name = "sensorlight-bracket"
+version = "0.1.0"
+description = "Parametric 3D-printable beam clamp bracket for Musashi LAL-315 sensor light"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "build123d>=0.9.0",
+    "cadquery-ocp==7.9.3.1.1",
+    "trimesh>=4.0.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+]
